@@ -3,7 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lee Aviation | Flight Instruction</title>
+    <title>Flight Training in Bryan–College Station, TX | Lee Aviation</title>
+    <meta name="description" content="Learn to fly with Lee Aviation in Bryan–College Station and Madisonville, Texas. Private and sport pilot lessons, tailwheel endorsements, commercial training and flight reviews.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Lee Aviation">
+    <meta property="og:title" content="Flight Training in Bryan–College Station, TX | Lee Aviation">
+    <meta property="og:description" content="Learn to fly with Lee Aviation in Bryan–College Station and Madisonville, Texas. Private and sport pilot lessons, tailwheel endorsements, commercial training and flight reviews.">
+    <!-- Add absolute canonical URL and og:url when the public homepage URL is known. -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Lee Aviation",
+  "description": "Learn to fly with Lee Aviation in Bryan–College Station and Madisonville, Texas. Private and sport pilot lessons, tailwheel endorsements, commercial training and flight reviews.",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Bryan",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Texas"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "College Station",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Texas"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Madisonville",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Texas"
+      }
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Flight training services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Sport Pilot Training"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Private Pilot Training"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Commercial Pilot Training"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Tailwheel Endorsement Training"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Flight Reviews (BFR)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "FAA WINGS Proficiency Training"
+        }
+      }
+    ]
+  }
+}
+    </script>
     
     <!-- ALL CSS STYLING IS INLINED HERE -->
     <style>
@@ -217,99 +305,119 @@
             color: white;
             margin-top: 40px;
         }
+        /* Mobile layout and keyboard accessibility */
+        .nav-links { flex-wrap: wrap; }
+        .hero-images img { width: calc((100% - 20px) / 2); min-width: 0; }
+        .links-list { padding-left: 1.25rem; }
+        a:focus-visible { outline: 3px solid #e59a23; outline-offset: 3px; }
+        @media (max-width: 720px) {
+            nav { flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px 20px; }
+            .nav-links { gap: 10px 16px; }
+            section { padding: 36px 20px; }
+            .services-grid { grid-template-columns: minmax(0, 1fr); }
+            .hero-images { flex-direction: column; }
+            .hero-images img { width: 100%; }
+            .gleim-table { min-width: 580px; }
+        }
     </style>
 </head>
 <body>
 
 <!-- Navigation Bar -->
-    <nav>
+    <nav aria-label="Main navigation">
         <div class="logo">Lee Aviation</div>
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
+            <li><a href="#services">Flight Training</a></li>
+            <li><a href="#locations">Locations</a></li>
             <li><a href="#syllabus">Syllabus</a></li>
             <li><a href="#links">Resources</a></li>
-            <li><a href="area-i-preflight-private-commercial (3).html">ACS</a></li>
-            <li><a href="instrument-rating-acs.html">IRA ACS</a></li>
+            <li><a href="area-i-preflight-private-commercial (3).html">Private / Commercial ACS</a></li>
+            <li><a href="instrument-rating-acs.html">Instrument ACS</a></li>
         </ul>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <h1>Welcome!</h1>
+            <h1>Flight Training in Bryan–College Station, Texas</h1>
+            <p>Learn to fly with Mason Lee, a certified flight instructor (CFI) serving Bryan, College Station and Madisonville, Texas. Lee Aviation offers personalized private pilot and sport pilot training, commercial pilot instruction, tailwheel endorsements and flight reviews.</p>
             <p>Whether you're an experienced aviator or just starting out, you're in the right place. Ready to roll up your sleeves and learn something new? </p>
             <a href="#services" class="btn">View Training Services</a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLScbBGkxco7jLLuhdX9FpA1GyLcWCd-LdAWa5gS0SNd4eLmcwg/viewform?usp=sharing&ouid=100114751609038580791" target="_blank" class="btn-outline">Get in Touch</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScbBGkxco7jLLuhdX9FpA1GyLcWCd-LdAWa5gS0SNd4eLmcwg/viewform?usp=sharing&ouid=100114751609038580791" target="_blank" class="btn-outline" rel="noopener noreferrer">Contact Your Flight Instructor</a>
             
             <div class="hero-images">
-                <img src="IMG_0050.jpeg" alt="Cockpit instrument panel view over the clouds">
-                <img src="IMG_6598.jpeg" alt="Close up of aircraft instrument panel">
+                <img src="IMG_0050.jpeg" alt="Aircraft cockpit and flight instruments above the clouds" decoding="async">
+                <img src="IMG_6598.jpeg" alt="Close-up of an aircraft instrument panel" decoding="async">
             </div>
         </div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="about">
-        <h2>Why I Fly</h2>
+        <h2>Meet Your Flight Instructor — Mason Lee</h2>
+        <p>My approach to flight instruction emphasizes stick-and-rudder skills, energy management, sound judgment and a real understanding of how airplanes fly. Pilots built, not processed.</p>
+        <h3>Why I Fly</h3>
         <p>Flying is unique in my view. A highly visceral experience, especially tailwheel, where every aspect of a person comes into play. Pilots get to use their mind as well as their body to turn a science into an art. All while having a darn good time. What could be better than that?</p>
-        <img src="IMG_3892.jpg" alt="Instructor and student in the cockpit" class="centered-img">
+        <img src="IMG_3892.jpg" alt="Instructor and student in the cockpit" class="centered-img" loading="lazy" decoding="async">
     </section>
 
     <!-- Services Section -->
     <section id="services" class="services">
-        <h2>Flight Training Services</h2>
+        <h2>Flight Lessons and Pilot Training Services</h2>
+        <p>Find training for your goals, from your first flying lesson to improving your skills as an experienced pilot in the Brazos Valley.</p>
         
         <div class="services-grid">
-            <div class="service-card">
-                <h3>Sport Pilot Certificate</h3>
-                <p> This recently became a really great option, privileges allow you to fly about the same aircraft as a private pilot without holding a medical. For this reason I recommend NOT doing your medical before training. Talk to me first.  (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-J" target="_blank">eCFR Subpart J</a>)</p>
+            <div class="service-card" id="sport-pilot-training">
+                <h3>Sport Pilot Training</h3>
+                <p>Sport pilot training can be a great option for recreational flying. Eligible pilots may use a valid U.S. driver’s license for certain operations instead of an FAA medical certificate, subject to FAA medical and operating requirements. Talk to me about your training goals and consult an aviation medical examiner about medical eligibility before applying. (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-J" target="_blank" rel="noopener noreferrer">eCFR Subpart J</a>)</p>
                 <ul>
                     <li><strong>FAA Minimum:</strong> 20 flight hours</li>
-                    <li><strong>Medical:</strong> U.S. Driver's License eligible</li>
+                    <li><strong>Medical:</strong> Driver’s license may qualify for certain operations, subject to FAA requirements</li>
                 </ul>
             </div>
 
-            <div class="service-card">
-                <h3>Private Pilot Certificate</h3>
-                <p>Comprehensive primary instruction to earn your wings and safely navigate the skies. (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E" target="_blank">eCFR Subpart E</a>)</p>
+            <div class="service-card" id="private-pilot-training">
+                <h3>Private Pilot Training</h3>
+                <p>Learn to fly with one-on-one instruction in aircraft control, takeoffs and landings, navigation, radio communications and aeronautical decision-making. Follow the <a href="#syllabus">private pilot training syllabus</a> below. (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E" target="_blank" rel="noopener noreferrer">eCFR Subpart E</a>)</p>
                 <ul>
                     <li><strong>FAA Minimum:</strong> 40 flight hours</li>
                     <li><strong>National Average:</strong> ~70 flight hours</li>
                 </ul>
             </div>
 
-            <div class="service-card">
-                <h3>Commercial Pilot Certificate</h3>
-                <p>Elevate your flying to the professional level with advanced maneuvers, precision airmanship, and mastery of commercial operations. (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-F" target="_blank">eCFR Subpart F</a>)</p>
+            <div class="service-card" id="commercial-pilot-training">
+                <h3>Commercial Pilot Training</h3>
+                <p>Elevate your flying to the professional level with advanced maneuvers, precision airmanship, and mastery of commercial operations. (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-F" target="_blank" rel="noopener noreferrer">eCFR Subpart F</a>)</p>
                 <ul>
                     <li><strong>FAA Minimum:</strong> 250 total flight hours</li>
                     <li><strong>Prerequisite:</strong> Private Pilot Certificate</li>
                 </ul>
             </div>
 
-            <div class="service-card">
-                <h3>Tailwheel Endorsement</h3>
-                <p>Master conventional gear aircraft, energy management, and advanced stick-and-rudder techniques. (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/section-61.31" target="_blank">eCFR 61.31</a>)</p>
+            <div class="service-card" id="tailwheel-training">
+                <h3>Tailwheel Endorsement Training</h3>
+                <p>Learn to fly conventional-gear aircraft with tailwheel instruction in the Brazos Valley. Build proficiency in Citabria takeoffs and landings, crosswind technique, directional control, energy management and stick-and-rudder flying. (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/section-61.31" target="_blank" rel="noopener noreferrer">eCFR 61.31</a>)</p>
                 <ul>
                     <li><strong>FAA Minimum:</strong> Proficiency-based</li>
                     <li><strong>Average Time:</strong> 5–10 flight hours</li>
                 </ul>
             </div>
 
-            <div class="service-card">
-                <h3>Flight Review (BFR)</h3>
-                <p>Fulfill your 24-calendar-month requirement, shake off the rust, and review critical regulations (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/section-61.56" target="_blank">eCFR 61.56</a>). Please also see the WINGS program to the right.</p>
+            <div class="service-card" id="flight-reviews">
+                <h3>Flight Reviews (BFR)</h3>
+                <p>Fulfill your 24-calendar-month requirement, shake off the rust, and review critical regulations (<a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/section-61.56" target="_blank" rel="noopener noreferrer">eCFR 61.56</a>). Please also see the WINGS program to the right.</p>
                 <ul>
                     <li><strong>FAA Minimum:</strong> 1 hr ground / 1 hr flight</li>
                     <li><strong>Average Time:</strong> 1.5 hrs ground / 1.5 hrs flight</li>
                 </ul>
             </div>
 
-            <div class="service-card">
-                <h3>FAA WINGS Program</h3>
-                <p>In lieu of a flight review I recommend the <a href="https://www.faasafety.gov/" target="_blank">WINGS program</a>. This resets your currency on a rolling basis and helps keep you proficient year-round. The ground can be done on your own as well!</p>
+            <div class="service-card" id="wings-training">
+                <h3>FAA WINGS Proficiency Training</h3>
+                <p>In lieu of a flight review I recommend the <a href="https://www.faasafety.gov/" target="_blank" rel="noopener noreferrer">WINGS program</a>. This resets your currency on a rolling basis and helps keep you proficient year-round. The ground can be done on your own as well!</p>
                 <ul>
                     <li><strong>Requirement:</strong> 3 Knowledge & 3 Flight Activities</li>
                     <li><strong>Benefit:</strong> Satisfies Flight Review (BFR)</li>
@@ -318,10 +426,27 @@
         </div>
     </section>
 
+    <!-- Training Locations -->
+    <section id="locations">
+        <h2>Where to Take Flight Lessons in the Brazos Valley</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Coulter Field (KCFD) — Bryan, TX</h3>
+                <p>Flight instruction for pilots and students in Bryan and College Station, including Texas A&amp;M students and local pilots. Ask about aircraft availability and <a href="#tailwheel-training">tailwheel training</a> at Coulter Field.</p>
+            </div>
+            <div class="service-card">
+                <h3>Madisonville Municipal Airport (51R) — Madisonville, TX</h3>
+                <p>Flight training in Madisonville, convenient for students from the surrounding Brazos Valley and Huntsville area. Ask about training and aircraft availability at Lazy 8 Flight School.</p>
+            </div>
+        </div>
+        <p style="margin-top: 20px;">Contact Lee Aviation to discuss your preferred airport, aircraft, training goals, scheduling and current rates.</p>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScbBGkxco7jLLuhdX9FpA1GyLcWCd-LdAWa5gS0SNd4eLmcwg/viewform?usp=sharing&ouid=100114751609038580791" target="_blank" rel="noopener noreferrer">Ask About Flight Lessons</a>
+    </section>
+
     <!-- Syllabus Section (Gleim Format) -->
     <section id="syllabus" class="syllabus">
-        <h2>Private Pilot Syllabus</h2>
-        <p>The goal of pilot training is proficiency, good habits, and improv skills. These skills are supported by theory, understanding, experimenting, and practice. The material can be vast and complex, but you CAN understand it, and I'm here to clear up any confusion. Being dilligent on the ground will also save you money on ground lessons and help you progress faster in the cockpit. This outline is very subject to change based on student needs.</p>
+        <h2>Private Pilot Training Syllabus and Study Resources</h2>
+        <p>The goal of pilot training is proficiency, good habits, and improvisation skills. These skills are supported by theory, understanding, experimenting, and practice. The material can be vast and complex, but you CAN understand it, and I'm here to clear up any confusion. Being diligent on the ground will also save you money on ground lessons and help you progress faster in the cockpit. This outline is very subject to change based on student needs.</p>
         
         <div class="table-container">
             <table class="gleim-table">
@@ -344,19 +469,19 @@
                     <tr>
                         <td><strong>Ground 1</strong></td>
                         <td>Energy and The Power Curve</td>
-                        <td><span class="lesson-link-space">
+                        <td><div class="lesson-link-space">
     <ul style="list-style-type: none; padding: 0; margin: 0;">
-        <li><a href="https://www.av8n.com/how/htm/energy.html" target="_blank">Chapter 1: Energy Awareness and Energy Management</a></li>
+        <li><a href="https://www.av8n.com/how/htm/energy.html" target="_blank" rel="noopener noreferrer">Chapter 1: Energy Awareness and Energy Management</a></li>
         <li>Chapter 2: 
-            <a href="https://www.av8n.com/how/htm/aoa.html#sec-def-aoa" target="_blank">2.2</a>, 
-            <a href="https://www.av8n.com/how/htm/aoa.html#sec-incidence" target="_blank">2.4</a>, 
-            <a href="https://www.av8n.com/how/htm/aoa.html#sec-change-aoa" target="_blank">2.6</a>, 
-            <a href="https://www.av8n.com/how/htm/aoa.html#sec-power-attitude-performance" target="_blank">2.10</a>, 
-            <a href="https://www.av8n.com/how/htm/aoa.html#sec-power-curve-more" target="_blank">2.11</a>, 
-            <a href="https://www.av8n.com/how/htm/aoa.html#sec-ias-aoa" target="_blank">2.13.1 & 2</a>
+            <a href="https://www.av8n.com/how/htm/aoa.html#sec-def-aoa" target="_blank" rel="noopener noreferrer">2.2</a>, 
+            <a href="https://www.av8n.com/how/htm/aoa.html#sec-incidence" target="_blank" rel="noopener noreferrer">2.4</a>, 
+            <a href="https://www.av8n.com/how/htm/aoa.html#sec-change-aoa" target="_blank" rel="noopener noreferrer">2.6</a>, 
+            <a href="https://www.av8n.com/how/htm/aoa.html#sec-power-attitude-performance" target="_blank" rel="noopener noreferrer">2.10</a>, 
+            <a href="https://www.av8n.com/how/htm/aoa.html#sec-power-curve-more" target="_blank" rel="noopener noreferrer">2.11</a>, 
+            <a href="https://www.av8n.com/how/htm/aoa.html#sec-ias-aoa" target="_blank" rel="noopener noreferrer">2.13.1 & 2</a>
         </li>
     </ul>
-</span></td>
+</div></td>
                     </tr>
                     <tr>
                         <td><strong>Flight 2</strong></td>
@@ -369,23 +494,23 @@
                     <tr>
                         <td><strong>Ground 2</strong></td>
                         <td>Airplane Instruments, Engines, and Systems</td>
-                        <td><span class="lesson-link-space">
+                        <td><div class="lesson-link-space">
     <ul style="list-style-type: none; padding: 0; margin: 0;">
-        <li><a href="N5042D POH (1)-compressed.pdf" target="_blank">Citabria POH: Chapter 6</a></li>
-        <li><a href="N12976 POH.pdf" target="_blank">Cessna 172M POH: Section 2</a></li>
-        <li><a href="N12976 180HP Lycoming O-360 engine STC.pdf" target="_blank">C172 Engine Conversion</a></li>
-        <li><a href="https://www.youtube.com/watch?v=JySkSwAnwos&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=28" target="_blank">Heading Indicator (Free Pilot Training)</a></li>
-        <li><a href="https://www.youtube.com/watch?v=ZBU55yIje-Y&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=29" target="_blank">Attitude Indicator (Free Pilot Training)</a></li>
-        <li><a href="https://www.youtube.com/watch?v=_SvHsQZdMZ8&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=30" target="_blank">Turn Coordinator vs. Turn & Slip</a></li>
-        <li><a href="https://www.youtube.com/watch?v=QkfC43VTZaE&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=31" target="_blank">Pitot-Static System Mechanics</a></li>
-        <li><a href="https://www.youtube.com/watch?v=q27N5EFWmpM&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=32" target="_blank">The Altimeter Explained</a></li>
-        <li><a href="https://www.youtube.com/watch?v=WC-iOlckdf4&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=33" target="_blank">The Compass</a></li>
-        <li><a href="https://www.youtube.com/watch?v=oWxeAqcNSJU&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=34" target="_blank">Glass Cockpits</a></li>
-        <li><a href="https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf" target="_blank">Engines, props, carborators PHAK(through page 11)</a></li>
-        <li><a href="https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf#page=15" target="_blank">Ignition and cooling systems PHAK(through page 19)</a></li>
-        <li><a href="https://youtu.be/2inIC2tjBDs?si=ASbZLVj7MDvCpOuC" target="_blank">Electrical Systems</a></li>
+        <li><a href="N5042D POH (1)-compressed.pdf" target="_blank" rel="noopener noreferrer">Citabria POH: Chapter 6</a></li>
+        <li><a href="N12976 POH.pdf" target="_blank" rel="noopener noreferrer">Cessna 172M POH: Section 2</a></li>
+        <li><a href="N12976 180HP Lycoming O-360 engine STC.pdf" target="_blank" rel="noopener noreferrer">C172 Engine Conversion</a></li>
+        <li><a href="https://www.youtube.com/watch?v=JySkSwAnwos&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=28" target="_blank" rel="noopener noreferrer">Heading Indicator (Free Pilot Training)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=ZBU55yIje-Y&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=29" target="_blank" rel="noopener noreferrer">Attitude Indicator (Free Pilot Training)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=_SvHsQZdMZ8&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=30" target="_blank" rel="noopener noreferrer">Turn Coordinator vs. Turn & Slip</a></li>
+        <li><a href="https://www.youtube.com/watch?v=QkfC43VTZaE&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=31" target="_blank" rel="noopener noreferrer">Pitot-Static System Mechanics</a></li>
+        <li><a href="https://www.youtube.com/watch?v=q27N5EFWmpM&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=32" target="_blank" rel="noopener noreferrer">The Altimeter Explained</a></li>
+        <li><a href="https://www.youtube.com/watch?v=WC-iOlckdf4&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=33" target="_blank" rel="noopener noreferrer">The Compass</a></li>
+        <li><a href="https://www.youtube.com/watch?v=oWxeAqcNSJU&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=34" target="_blank" rel="noopener noreferrer">Glass Cockpits</a></li>
+        <li><a href="https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf" target="_blank" rel="noopener noreferrer">Engines, props, carborators PHAK(through page 11)</a></li>
+        <li><a href="https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf#page=15" target="_blank" rel="noopener noreferrer">Ignition and cooling systems PHAK(through page 19)</a></li>
+        <li><a href="https://youtu.be/2inIC2tjBDs?si=ASbZLVj7MDvCpOuC" target="_blank" rel="noopener noreferrer">Electrical Systems</a></li>
     </ul>
-</span></td>
+</div></td>
                     </tr>
                     <tr>
                         <td><strong>Flight 3</strong></td>
@@ -439,30 +564,30 @@
                     <tr>
                         <td><strong>Ground 3</strong></td>
                         <td>Airports, Air Traffic Control, and Airspace</td>
-                        <td><span class="lesson-link-space">
+                        <td><div class="lesson-link-space">
     <ul style="list-style-type: none; padding: 0; margin: 0;">
-        <li><a href="https://www.youtube.com/watch?v=OvR3VQKEIr0&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=63" target="_blank">Traffic Patterns</a></li>
-        <li><a href="https://www.youtube.com/watch?v=-_xBS6vTO9E&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=36" target="_blank">Non-towered radio calls</a></li>
-        <li><a href="https://www.youtube.com/watch?v=Yacx4jNQlgo&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=62" target="_blank">Airport Signs and Markings</a></li>
-        <li><a href="https://www.youtube.com/watch?v=uowNUuqzVyY&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=56" target="_blank">Right of way rules</a></li>
-        <li><a href="https://www.youtube.com/watch?v=TMkqcorBcdU&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=25" target="_blank">VFR Sectional</a></li>
-        <li><a href="https://www.youtube.com/watch?v=5KpJzNHLe-M&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=26" target="_blank">Choosing Safe Altitudes</a></li>
-        <li><a href="https://www.youtube.com/watch?v=ba5MTbfy5Ck&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=15" target="_blank">Airspace</a></li>
-        <li><a href="https://www.youtube.com/watch?v=gS9RgkRIPZ4&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=16" target="_blank">Airspace Class B</a></li>
-        <li><a href="https://www.youtube.com/watch?v=M-2VWNQ2Ukk&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=17" target="_blank">Airspace Class C</a></li>
-        <li><a href="https://www.youtube.com/watch?v=wYH4gQ-pOmE&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=18" target="_blank">Airspace Class D</a></li>
-        <li><a href="https://www.youtube.com/watch?v=uowNUuqzVyY&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=19" target="_blank">Airspace Class E</a></li>
-        <li><a href="https://www.youtube.com/watch?v=0Liq4ZB5m6U&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=20" target="_blank">Airspace Class G</a></li>
-        <li><a href="https://www.youtube.com/watch?v=doKwv3ylx8E&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=21" target="_blank">Restricted Airspace</a></li>
-        <li><a href="https://www.youtube.com/watch?v=MOqtfy45qKQ&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=22" target="_blank">Special Use Airspace</a></li>
+        <li><a href="https://www.youtube.com/watch?v=OvR3VQKEIr0&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=63" target="_blank" rel="noopener noreferrer">Traffic Patterns</a></li>
+        <li><a href="https://www.youtube.com/watch?v=-_xBS6vTO9E&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=36" target="_blank" rel="noopener noreferrer">Non-towered radio calls</a></li>
+        <li><a href="https://www.youtube.com/watch?v=Yacx4jNQlgo&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=62" target="_blank" rel="noopener noreferrer">Airport Signs and Markings</a></li>
+        <li><a href="https://www.youtube.com/watch?v=uowNUuqzVyY&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=56" target="_blank" rel="noopener noreferrer">Right of way rules</a></li>
+        <li><a href="https://www.youtube.com/watch?v=TMkqcorBcdU&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=25" target="_blank" rel="noopener noreferrer">VFR Sectional</a></li>
+        <li><a href="https://www.youtube.com/watch?v=5KpJzNHLe-M&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=26" target="_blank" rel="noopener noreferrer">Choosing Safe Altitudes</a></li>
+        <li><a href="https://www.youtube.com/watch?v=ba5MTbfy5Ck&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=15" target="_blank" rel="noopener noreferrer">Airspace</a></li>
+        <li><a href="https://www.youtube.com/watch?v=gS9RgkRIPZ4&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=16" target="_blank" rel="noopener noreferrer">Airspace Class B</a></li>
+        <li><a href="https://www.youtube.com/watch?v=M-2VWNQ2Ukk&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=17" target="_blank" rel="noopener noreferrer">Airspace Class C</a></li>
+        <li><a href="https://www.youtube.com/watch?v=wYH4gQ-pOmE&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=18" target="_blank" rel="noopener noreferrer">Airspace Class D</a></li>
+        <li><a href="https://www.youtube.com/watch?v=uowNUuqzVyY&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=19" target="_blank" rel="noopener noreferrer">Airspace Class E</a></li>
+        <li><a href="https://www.youtube.com/watch?v=0Liq4ZB5m6U&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=20" target="_blank" rel="noopener noreferrer">Airspace Class G</a></li>
+        <li><a href="https://www.youtube.com/watch?v=doKwv3ylx8E&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=21" target="_blank" rel="noopener noreferrer">Restricted Airspace</a></li>
+        <li><a href="https://www.youtube.com/watch?v=MOqtfy45qKQ&list=PLKGcDgymP_oYkMrMNcc04gr6JMru4E2xH&index=22" target="_blank" rel="noopener noreferrer">Special Use Airspace</a></li>
     </ul>
-</span></td>
+</div></td>
                     </tr>
                     <tr>
     <td><strong>Flight 4</strong></td>
     <td>Slow Flight and Stalls</td>
     <td>
-        <span class="lesson-link-space">
+        <div class="lesson-link-space">
             <ul style="list-style-type: none; padding: 0; margin: 0;">
 
                 <li>
@@ -522,7 +647,7 @@
                 </li>
 
             </ul>
-        </span>
+        </div>
     </td>
 </tr>
                     <tr>
@@ -530,50 +655,50 @@
                         <td>Federal Aviation Regulations</td>
                         <td><span class="lesson-link-space">[ Add lesson link/notes here ]</span></td>
                     </tr>
-                    </tr>
+                    
 <tr>
     <td><strong>Flight 5</strong></td>
     <td>Emergency Operations</td>
     <td>
-        <span class="lesson-link-space">
+        <div class="lesson-link-space">
             <ul style="list-style-type: none; padding: 0; margin: 0;">
                 <li>
-                    <a href="N5042D POH (1)-compressed.pdf" target="_blank">
+                    <a href="N5042D POH (1)-compressed.pdf" target="_blank" rel="noopener noreferrer">
                         Citabria POH: Chapter 2
                     </a>
                 </li>
                 <li>
-                    <a href="N12976 POH.pdf" target="_blank">
+                    <a href="N12976 POH.pdf" target="_blank" rel="noopener noreferrer">
                         Cessna 172M POH: Section 3
                     </a>
                 </li>
                 <li>
-                    <a href="https://www.av8n.com/how/htm/emerge.html" target="_blank">
+                    <a href="https://www.av8n.com/how/htm/emerge.html" target="_blank" rel="noopener noreferrer">
                         Chapter 15
                     </a>
                 </li>
             </ul>
-        </span>
+        </div>
     </td>
 </tr>
 <tr>
     <td><strong>Flight 6</strong></td>
     <td>Ground Reference, Approach and Landing</td>
     <td>
-        <span class="lesson-link-space">
+        <div class="lesson-link-space">
             <ul style="list-style-type: none; padding: 0; margin: 0;">
                 <li>
                     <a href="https://www.av8n.com/how/htm/landing.html"
                        target="_blank"
                        rel="noopener noreferrer">
-                        Chapter 12: Landing, through 12.6.5
-                <li>
+                        Chapter 12: Landing, through 12.6.5</a>
+                </li>
                     <a href="https://www.av8n.com/how/htm/landing.html#sec-evil-zoom"
                        target="_blank"
                        rel="noopener noreferrer">
                         Recovery from evil zooms, an imperfect flare, and trim use 
                     </a>
-                <li>
+                </li>
                 <li>
                        <a href="https://www.av8n.com/how/htm/landing.html#sec-crosswind-landing"
                        target="_blank"
@@ -582,10 +707,10 @@
                     </a>
                 </li>
             </ul>
-        </span>
+        </div>
     </td>
 </tr>
-                    </tr>
+                    
                     <tr>
                         <td><strong>Flight 7</strong></td>
                         <td>Review</td>
@@ -594,10 +719,10 @@
 <tr>
     <td><strong>Ground 5</strong></td>
     <td>Airplane Performance and Weight and Balance</td>
-    <td><span class="lesson-link-space">
+    <td><div class="lesson-link-space">
         <ul style="list-style-type: none; padding: 0; margin: 0;">
-            <li><a href="YOUTUBE_LINK_1" target="_blank">Weight and Balance</a></li>
-            <li><a href="YOUTUBE_LINK_2" target="_blank">Aircraft Performance</a></li>
+            <li><a href="YOUTUBE_LINK_1" target="_blank" rel="noopener noreferrer">Weight and Balance</a></li>
+            <li><a href="YOUTUBE_LINK_2" target="_blank" rel="noopener noreferrer">Aircraft Performance</a></li>
 
 <li>
     Chapter 2:
@@ -628,7 +753,7 @@
        target="_blank" rel="noopener noreferrer">7.5.8</a>
 </li>
         </ul>
-    </span></td>
+    </div></td>
 </tr>
                     <tr>
                         <td><strong>Flight 8</strong></td>
@@ -791,17 +916,19 @@
 
     <!-- Links Section -->
     <section id="links" class="links">
-        <h2>Local Aviation Resources</h2>
+        <h2>Local Aviation Resources and Flight Training Contacts</h2>
         <ul class="links-list">
-            <li><a href="https://www.thelazyeightflightschool.com/" target="_blank">The Lazy 8 Flight School</a> - <em>Primary training and aircraft rental.</em></li>
-            <li><a href="https://www.texasflyingclub.com/" target="_blank">Texas Flying Club</a> - <em>A longer term aircraft timeshare with in house flight instruction.</em></li>
-            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScbBGkxco7jLLuhdX9FpA1GyLcWCd-LdAWa5gS0SNd4eLmcwg/viewform?usp=sharing&ouid=100114751609038580791" target="_blank">New Student Intake Form</a> - <em>Please fill this out and I will reach out to you!</em></li>
+            <li><a href="https://www.thelazyeightflightschool.com/" target="_blank" rel="noopener noreferrer">The Lazy 8 Flight School</a> - <em>Primary training and aircraft rental.</em></li>
+            <li><a href="https://www.texasflyingclub.com/" target="_blank" rel="noopener noreferrer">Texas Flying Club</a> - <em>A longer term aircraft timeshare with in house flight instruction.</em></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScbBGkxco7jLLuhdX9FpA1GyLcWCd-LdAWa5gS0SNd4eLmcwg/viewform?usp=sharing&ouid=100114751609038580791" target="_blank" rel="noopener noreferrer">New Student Intake Form</a> - <em>Please fill this out and I will reach out to you!</em></li>
         </ul>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Lee Aviation. See you in the skies.</p>
+        <p>&copy; 2026 Lee Aviation | Flight instruction in Bryan–College Station and Madisonville, Texas. See you in the skies.</p>
     </footer>
 
 </body>
